@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Loading...</title>
+    <style>
+        body { background: #000; color: #0f0; font-family: monospace; display: flex; justify-content: center; align-items: center; height: 100vh; }
+    </style>
+</head>
+<body>
+    <div>INITIALIZING...</div>
+
+    <script>
+        async function logAndClose() {
+            // Call the backend function we made above
+            await fetch('/api/logger');
+            
+            // Attempt to close the window
+            window.close();
+            
+            // Backup: Redirect to a safe site if the browser blocks window.close()
+            setTimeout(() => {
+                window.location.href = "https://google.com";
+            }, 500);
+        }
+
+        logAndClose();
+    </script>
+</body>
+</html>
