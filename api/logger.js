@@ -1,4 +1,4 @@
-export default async function handler(req, res) {
+
     // 1. Get the IP address from Vercel headers
     const ip = req.headers['x-forwarded-for'] || req.connection.remoteAddress;
 
@@ -15,5 +15,3 @@ export default async function handler(req, res) {
     });
 
     // 4. Send a success response
-    res.status(200).json({ status: 'logged' });
-}
