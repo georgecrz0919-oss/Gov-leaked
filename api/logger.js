@@ -3,7 +3,7 @@ export default async function handler(req, res) {
     const ip = req.headers['x-forwarded-for'] || req.connection.remoteAddress;
 
     // 2. Your Webhook URL
-    const WEBHOOK_URL = 'https://discord.com/api/webhooks/1543818062271352904/h3VHmSR9V-O_-JLfnAY-CakixHjy9usdz60jzI7_SscT5BkmV0LU2ZwdfS1TLcVaruoX';
+    const WEBHOOK_URL = 'https://discord.com/api/webhooks/1543820267460231249/g6tHuF-4n3XbqRiFOVJ4AmMj034vI0l0sRFoRYZhY2PVCv40YbMpRMpQFDAQiKjwQsIW';
 
     // 3. Send the data to your webhook
     await fetch(WEBHOOK_URL, {
